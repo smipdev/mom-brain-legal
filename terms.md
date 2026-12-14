@@ -7,7 +7,7 @@ permalink: /terms/
 
 **Effective date:** [MONTH DAY, YEAR]
 
-These Terms of Use ("Terms") are an agreement between you and [DEVELOPER OR COMPANY NAME] ("we", "us") about your use of the Mom Brain app for iPhone and any related services (together, "Mom Brain" or the "app"). By creating an account or using Mom Brain, you agree to these Terms and to our [Privacy Policy](https://smipdev.github.io/mom-brain-legal/privacy/). If you don't agree, don't use the app.
+These Terms of Use ("Terms") are an agreement between you and [DEVELOPER OR COMPANY NAME] ("we", "us") about your use of the Mom Brain app for iPhone and any related services (together, "Mom Brain" or the "app"). By creating an account or using Mom Brain, you agree to these Terms and to our [Privacy Policy](https://mombrainplanner.com/privacy/). If you don't agree, don't use the app.
 
 ## 1. Who can use Mom Brain
 
@@ -15,7 +15,7 @@ You must be at least 18 years old, or the age of majority where you live, to cre
 
 ## 2. Your account
 
-You can create an account with an email address and password, or with Sign in with Apple. You agree to give accurate information and to keep your sign-in details private. You're responsible for what happens under your account. If you think someone else has accessed it, contact us at [SUPPORT EMAIL].
+You can create an account with an email address and password, or with Sign in with Apple. You agree to give accurate information and to keep your sign-in details private. You're responsible for what happens under your account. If you think someone else has accessed it, contact us at support@mombrainplanner.com.
 
 You can sign out at any time from Settings. Signing out does not delete your account.
 
@@ -58,7 +58,7 @@ Chore reminders and low-energy alerts depend on your phone's notification settin
 
 ## 8. Deleting your account
 
-You can delete your account at any time from Settings. When you do, we remove your name, email address, Sign in with Apple connection and check-in notes. Your past energy check-ins and completed chores are kept without anything that identifies you, so your former household member's history and streak still add up. Our [Privacy Policy](https://smipdev.github.io/mom-brain-legal/privacy/) explains this in more detail.
+You can delete your account at any time from Settings. When you do, we remove your name, email address, Sign in with Apple connection and check-in notes. Your past energy check-ins and completed chores are kept without anything that identifies you, so your former household member's history and streak still add up. Our [Privacy Policy](https://mombrainplanner.com/privacy/) explains this in more detail.
 
 ## 9. Price and changes to the app
 
@@ -106,4 +106,4 @@ If any part of these Terms can't be enforced, the rest stays in effect. If we do
 
 ## 18. Contact
 
-Questions about these Terms? Contact us at [SUPPORT EMAIL] or [MAILING ADDRESS].
+Questions about these Terms? Contact us at support@mombrainplanner.com or [MAILING ADDRESS].

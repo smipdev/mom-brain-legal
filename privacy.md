@@ -7,7 +7,7 @@ permalink: /privacy/
 
 **Effective date:** [MONTH DAY, YEAR]
 
-This Privacy Policy explains what information [DEVELOPER OR COMPANY NAME] ("we", "us") collects through the Mom Brain app for iPhone ("Mom Brain" or the "app"), how we use and share it, and the choices you have. It is part of our [Terms of Use](https://smipdev.github.io/mom-brain-legal/terms/).
+This Privacy Policy explains what information [DEVELOPER OR COMPANY NAME] ("we", "us") collects through the Mom Brain app for iPhone ("Mom Brain" or the "app"), how we use and share it, and the choices you have. It is part of our [Terms of Use](https://mombrainplanner.com/terms/).
 
 The short version: we collect only what Mom Brain needs to work. Your check-ins are shared with the one person in your household and with no one else except the service providers that run the app for us. We don't sell your information, we don't show ads, and we don't track you across other apps or websites.
 
@@ -22,7 +22,7 @@ The short version: we collect only what Mom Brain needs to work. Your check-ins 
 | Check-ins | Energy level (0 to 10), up to three feelings, an optional note, and the time you logged it | To show your check-ins to you and your household member, build the calendar and send low-energy alerts |
 | Chores | Title, notes, finish-by time, reminder setting, whether it's done, who completed it and when | To run the shared chore list, progress bar, streak and reminders |
 | Household details | Your invite code, who created the household and who joined | To connect you with your household member |
-| Messages to us | Anything you send to [SUPPORT EMAIL] | To answer you |
+| Messages to us | Anything you send to support@mombrainplanner.com | To answer you |
 
 ### Information collected automatically
 
@@ -77,12 +77,12 @@ If you leave or are removed from a household, your household member stops seeing
 - **Update your information.** Contact us to change your name or email address.
 - **Notifications.** Turn notifications for Mom Brain on or off at any time in your iPhone's Settings.
 - **Leave a household.** Leave, or remove your household member, from Settings in the app.
-- **Delete your account.** Use Delete account in the app's Settings, or ask us at [SUPPORT EMAIL].
-- **Access or copy your information.** Ask us at [SUPPORT EMAIL] for a copy of the information we hold about you.
+- **Delete your account.** Use Delete account in the app's Settings, or ask us at support@mombrainplanner.com.
+- **Access or copy your information.** Ask us at support@mombrainplanner.com for a copy of the information we hold about you.
 
-Depending on where you live, you may have more rights, such as the right to correct your information, to object to or limit how we use it, or to withdraw consent. To use any of them, contact us at [SUPPORT EMAIL]. We'll verify your request by checking that it comes from the email address on your account, and we'll respond within the time the law requires. We won't treat you differently for using your privacy rights. If you're in the European Economic Area or the UK, you can also complain to your local data protection authority.
+Depending on where you live, you may have more rights, such as the right to correct your information, to object to or limit how we use it, or to withdraw consent. To use any of them, contact us at support@mombrainplanner.com. We'll verify your request by checking that it comes from the email address on your account, and we'll respond within the time the law requires. We won't treat you differently for using your privacy rights. If you're in the European Economic Area or the UK, you can also complain to your local data protection authority.
 
-If you live in a US state with a consumer health data law, such as Washington, you can ask us to confirm what health-related information we hold, ask for a copy of it, ask us to delete it, and withdraw your consent, by contacting us at [SUPPORT EMAIL].
+If you live in a US state with a consumer health data law, such as Washington, you can ask us to confirm what health-related information we hold, ask for a copy of it, ask us to delete it, and withdraw your consent, by contacting us at support@mombrainplanner.com.
 
 ## 6. Security
 
@@ -94,7 +94,7 @@ Your information is stored on servers in [COUNTRY OR REGION]. If you use Mom Bra
 
 ## 8. Children
 
-Mom Brain is for adults 18 and older. We don't knowingly collect information from children under 13 (or the age set by your local law). If you believe a child has given us information, contact us at [SUPPORT EMAIL] and we'll delete it.
+Mom Brain is for adults 18 and older. We don't knowingly collect information from children under 13 (or the age set by your local law). If you believe a child has given us information, contact us at support@mombrainplanner.com and we'll delete it.
 
 ## 9. Changes to this policy
 
@@ -102,4 +102,4 @@ We may update this Privacy Policy. If a change is significant, we'll tell you in
 
 ## 10. Contact
 
-Questions or requests about your privacy? Contact us at [SUPPORT EMAIL] or [MAILING ADDRESS].
+Questions or requests about your privacy? Contact us at support@mombrainplanner.com or [MAILING ADDRESS].

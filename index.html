@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mom Brain: Mental Load Planner</title>
+<meta name="description" content="Lighten the mental load, one chore at a time. Share the chore list, check in on each other's energy, and end the day feeling lighter.">
+<meta property="og:title" content="Mom Brain: Mental Load Planner">
+<meta property="og:description" content="Share the chores, check in on each other's energy, and end the day feeling lighter.">
+<meta property="og:image" content="assets/logo.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+  :root {
+    --bg: #FFF8F5; --card: #FFFFFF; --coral: #D9897A; --deep: #B9665A; --blush: #F6C8BC;
+    --blushLight: #FBEAE5; --text: #4A302B; --muted: #8F6F68; --line: #F0DCD6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: var(--deep); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+  header.top { display: flex; align-items: center; gap: 10px; padding: 22px 0; }
+  header.top img { width: 34px; height: 34px; }
+  header.top .brand { font-weight: 800; color: var(--deep); font-size: 19px; letter-spacing: -0.2px; text-decoration: none; }
+  header.top nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; }
+  header.top nav a { color: var(--muted); text-decoration: none; }
+  header.top nav a:hover { color: var(--deep); }
+
+  .hero { text-align: center; padding: 40px 0 56px; }
+  .hero img { width: 148px; height: 148px; }
+  .hero h1 {
+    font-size: clamp(40px, 7vw, 64px); line-height: 1.04; letter-spacing: -0.03em;
+    margin: 18px 0 0; color: var(--deep); font-weight: 800;
+  }
+  .hero .kicker { font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--coral); margin-top: 10px; }
+  .hero p.lede { max-width: 560px; margin: 16px auto 0; font-size: 20px; color: var(--text); }
+  .cta { margin-top: 30px; display: inline-flex; align-items: center; gap: 10px; background: var(--text); color: #fff;
+    border-radius: 14px; padding: 13px 22px; font-weight: 700; text-decoration: none; font-size: 16px; }
+  .cta svg { width: 20px; height: 20px; fill: #fff; }
+  .cta small { display: block; font-weight: 500; font-size: 12px; opacity: 0.8; line-height: 1.1; }
+  .cta span { text-align: left; line-height: 1.2; }
+  .soon { display: block; margin-top: 12px; font-size: 14px; color: var(--muted); }
+
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding-bottom: 56px; }
+  .feature { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px 22px;
+    box-shadow: 0 6px 20px rgba(185, 102, 90, 0.07); }
+  .icon { width: 46px; height: 46px; border-radius: 50%; background: var(--blushLight); display: flex; align-items: center; justify-content: center; }
+  .icon svg { width: 24px; height: 24px; stroke: var(--deep); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .feature h2 { font-size: 19px; margin: 14px 0 6px; letter-spacing: -0.2px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 16px; }
+
+  .together { background: var(--blushLight); border-radius: 28px; padding: 36px 32px; text-align: center; margin-bottom: 56px; }
+  .together h2 { margin: 0; font-size: clamp(26px, 4vw, 34px); letter-spacing: -0.02em; line-height: 1.15; }
+  .together p { max-width: 600px; margin: 12px auto 0; color: var(--text); }
+
+  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; display: flex; flex-wrap: wrap; gap: 14px 24px;
+    align-items: center; font-size: 14px; color: var(--muted); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 18px; margin-left: auto; }
+  footer a { color: var(--muted); }
+
+  @media (max-width: 760px) {
+    .features { grid-template-columns: 1fr; }
+    header.top nav { display: none; }
+    .hero { padding-top: 20px; }
+    .hero p.lede { font-size: 18px; }
+    footer nav { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="assets/logo.png" alt="">
+    <a class="brand" href="./">Mom Brain</a>
+    <nav>
+      <a href="privacy/">Privacy</a>
+      <a href="terms/">Terms</a>
+      <a href="mailto:support@mombrainplanner.com">Support</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="assets/logo.png" alt="Mom Brain logo: a brain with a heart in the middle">
+      <h1>Mom Brain</h1>
+      <div class="kicker">Mental Load Planner</div>
+      <p class="lede">Lighten the mental load, one chore at a time. Share the list, cheer each other on, and end the day feeling lighter.</p>
+      <a class="cta" href="#" aria-disabled="true" onclick="return false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.24 1.83-3.32 1.91-3.37-1.04-1.52-2.66-1.73-3.24-1.75-1.38-.14-2.69.81-3.39.81-.7 0-1.78-.79-2.93-.77-1.5.02-2.89.88-3.67 2.22-1.57 2.72-.4 6.74 1.12 8.95.75 1.08 1.63 2.29 2.79 2.25 1.12-.05 1.54-.72 2.9-.72 1.35 0 1.73.72 2.92.7 1.21-.02 1.97-1.1 2.71-2.18.86-1.25 1.21-2.46 1.23-2.52-.03-.01-2.35-.9-2.37-3.57zM14.14 6.05c.61-.75 1.03-1.78.92-2.81-.89.04-1.97.6-2.6 1.34-.57.66-1.07 1.72-.94 2.73.99.08 2.01-.5 2.62-1.26z"/></svg>
+        <span><small>Coming soon to the</small>App Store</span>
+      </a>
+      <span class="soon">For iPhone</span>
+    </section>
+
+    <section class="features" aria-label="What Mom Brain does">
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="16" height="10" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M5.5 10v4M8.5 10v4"/></svg></div>
+        <h2>Log your energy and mood</h2>
+        <p>Check in on a 0&ndash;10 energy scale and pick up to three feelings. It takes seconds, as often as you like.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg></div>
+        <h2>Share the chores</h2>
+        <p>One chore list for the whole household, with due times, repeats and reminders that do the remembering.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4 0-6.5-2.6-6.5-6 0-3.6 3-5.6 3.5-9 2 1.3 3 3 3.2 5 .9-.8 1.5-1.9 1.6-3.2 2.3 1.9 3.7 4.4 3.7 7.2 0 3.4-2.5 6-5.5 6z"/></svg></div>
+        <h2>Build a streak</h2>
+        <p>Finish the day's list and watch your streak grow, with a little celebration when everything is done.</p>
+      </div>
+    </section>
+
+    <section class="together">
+      <h2>Made for two. Works great for one.</h2>
+      <p>Invite your partner to see each other's check-ins and help with the same list. You'll get a gentle heads-up when they're running low. Or keep it to yourself; everything works with just you.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; <span id="year">2026</span> Mom Brain</span>
+    <nav>
+      <a href="privacy/">Privacy Policy</a>
+      <a href="terms/">Terms of Use</a>
+      <a href="mailto:support@mombrainplanner.com">support@mombrainplanner.com</a>
+    </nav>
+  </footer>
+</div>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
